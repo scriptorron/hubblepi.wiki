@@ -13,7 +13,7 @@ Moon, details
 ![Moon, details](images/Mond_210222_AutoStakkert_Mosaik_detail.jpg)
 
 
-Jupiter with 2 of its moons, 98x50 ms exposure time
+Jupiter with 3 of its moons, 98x50 ms exposure time
 
 ![Jupiter](images/Jupiter_Ganymed_Europa_Io-98x50ms-FW_ImPPG_Gimp_markiert.PNG)
 
